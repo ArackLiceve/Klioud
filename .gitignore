@@ -1,0 +1,13 @@
+*.env
+.uploader_config
+upload_server.log
+uploads/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+*.exe
+uploader
+*.dSYM/

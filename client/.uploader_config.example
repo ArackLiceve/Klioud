@@ -1,0 +1,15 @@
+# 客户端配置示例
+# 复制此文件为 .uploader_config 并修改为实际配置
+# 使用 uploader -s 可以自动生成此文件
+
+# 服务端上传接口地址
+server_url=http://your-server-address:8001/upload
+
+# 认证Token
+auth_token=your_secure_token_here
+
+# 最大重试次数
+max_retries=3
+
+# 是否显示上传进度 (true/false)
+show_progress=true
